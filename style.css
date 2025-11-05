@@ -1,0 +1,207 @@
+/* ===== Base Styles ===== */
+body {
+  font-family: "Comic Sans MS";
+  /* background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ffc0cb); */
+  background-color: #883344;
+  background-size: 300% 300%;
+  animation: bgMove 10s infinite alternate;
+  color: white;
+  margin: 0;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+@keyframes bgMove {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+/* ===== Header ===== */
+header {
+  font-family: "Comic Sans MS", cursive;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(5px);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+  text-decoration: 2px underline white;
+}
+
+/* ===== Sections ===== */
+.page {
+  display: none;
+  padding: 40px;
+}
+
+.page.active {
+  display: block;
+}
+
+/* ===== Slideshow ===== */
+.slideshow {
+  max-width: 400px;
+  margin: 30px auto;
+  position: relative;
+}
+
+.slides img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.caption {
+  background: rgba(255, 255, 255, 0.4);
+  color: #883344;
+  border-radius: 20px;
+  padding: 10px;
+  position: absolute;
+  bottom: 10px;
+  width: 80%;
+  left: 10%;
+  font-weight: bold;
+}
+
+/* ===== Buttons ===== */
+button {
+  background: #6a1c3c;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #fff;
+}
+
+/* ===== Music Player ===== */
+.music-player {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(255, 182, 193, 0.8);
+  border-radius: 25px;
+  padding: 10px 20px;
+  border: 2px solid white;
+  box-shadow: 0 0 10px rgba(255,105,180,0.6);
+  backdrop-filter: blur(8px);
+}
+
+/* =====  kao ===== */
+.kao p {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+}
+
+@media screen and (max-width: 420px) {
+  .kao p {
+    font-size: 20px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .kao p {
+    font-size: 15px;
+  }
+  h2 {
+    font-size: 15px;
+  }
+}
+
+#musicToggle {
+  background: #883344;
+  border: none;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 15px;
+}
+
+/* Floating Hearts */
+.heart {
+  position: fixed;
+  color: #ff1493;
+  font-size: 20px;
+  animation: floatUp 6s linear forwards;
+  opacity: 0.8;
+}
+
+/* ===== About Her Section ===== */
+.about-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.about-container img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(255, 182, 193, 0.8);
+}
+
+.about-text p {
+  font-family: 'dancing Script', cursive;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  line-height: 1.6;
+  font-size: 16px;
+  margin: 5px 0;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Typewriter effect container */
+#aboutText {
+  font-size: 18px;
+  color: white;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(255, 182, 193, 0.6);
+  white-space: pre-line; /* allows new lines */
+  min-height: 200px;
+  overflow: hidden;
+  border-right: 2px solid white;
+  animation: blink 0.8s step-end infinite alternate;
+}
+
+@keyframes blink {
+  from { border-color: white; }
+  to { border-color: transparent; }
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-800px) scale(1.5); opacity: 0; }
+}
